@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <script th:src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link th:href="@{/css/join.css}" rel="stylesheet">
+    <title>회원가입</title>
+</head>
+
+<body>
+
+    <!-- 브레드크럼 -->
+    <nav class="page-navigation">
+        <ul class="page-navigation-inner">
+            <li class="page-nav">
+                <a th:href="@{/}">HOME</a>
+            </li>
+            <li class="page-nav active">
+                <a th:href="@{/user/join}">회원가입</a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="section">
+        <div class="section-title">
+            <h2 class="title">
+                해피포인트 생활
+                <span class="title-span">첫단계</span>
+            </h2>
+            <p class="subtitle">
+                시작을 위해 먼저 본인 인증을 진행해 주세요.
+            </p>
+        </div>
+        <div class="section-inner">
+            <div class="verification-wrap">
+                <div class="verification-inner">
+                    <a th:href="@{/user/signup}">
+                        <div class="verification">
+                            <img th:src="@{/images/icon/icon-phone.svg}" id="verification-cell" alt="휴대폰 인증">
+                            <span>휴대폰</span>
+                        </div>
+                    </a>
+                    <a th:href="@{/user/signup}">
+                        <div class="verification">
+                            <img th:src="@{/images/icon/icon-ipin.svg}" id="verification-ipin" alt="아이핀 인증">
+                            <span>아이핀</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="verification-info">
+                    <ul>
+                        <li>만 14세 미만은 본인인증 후 법정대리인의 동의가 필요합니다</li>
+                        <li>휴면 계정 해제 시, 문제가 발생할 경우 챗봇으로 문의 바랍니다</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>해피봇</title>
+    <link rel="icon" th:href="@{/images/icon/happybot/happybot_profile.png}">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script th:src="@{/js/chatbot.js}"></script>
+    <link rel="stylesheet" th:href="@{/css/chatbot.css}">
+    <link rel="stylesheet" th:href="@{https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css}">
+</head>
+
+<body>
+    <div class="chatview">
+
+        <!-- 헤더 -->
+        <div class="section">
+            <div class="section-top">
+                <div class="happybot_logo">
+                    <a th:href="@{/#}">
+                        <img th:src="@{/images/icon/happybot/happybot_logo.png}" alt="해피봇 로고">
+                    </a>
+                </div>
+                <h3>해피봇</h3>
+                <div class="happybot_information">
+                    <a th:href="@{/#}">
+                        <img th:src="@{/images/icon/happybot/happybot_information.png}" alt="해피봇 이용가이드">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 채팅창 -->
+        <div class="chat-box-wrap">
+            <div class="chat-box">
+                <div class="chatbot">
+                    <div class="bot-profile-icon">
+                        <img th:src="@{/images/icon/happybot/happybot_profile.png}" alt="해피봇 프로필">
+                        <span>해피봇</span>
+                    </div>
+                    <!-- 챗봇 안내메시지 -->
+                    <div class="chatbot-message">
+                        <p>안녕하세요!🖐</p>
+                        <p>저는 해피서비스를 돕는 <strong>해피봇</strong>이에요🙂</p>
+                        <br>
+                        <p>어떤 것이 궁금하신가요?
+                            <br>
+                            아래 버튼을 선택하거나 직접 질문을 입력해보세요.
+                            <br>
+                            해피봇이 친절하게 답변해줄게요!
+                        </p>
+                        <!-- 질문 박스 -->
+                        <div class="chatbot-questionbox">
+                            <div class="question-grid">
+                                <div class="grid-card" style="order: 0" data-question="개인정보">
+                                    <img th:src="@{/images/icon/happybot/happybot_personal-info.png}" alt="">
+                                    <p>개인정보</p>
+                                </div>
+                                <div class="grid-card" style="order: 1" data-question="HP카드">
+                                    <img th:src="@{/images/icon/happybot/happybot_hp-card.png}" alt="">
+                                    <p>HP카드</p>
+                                </div>
+                                <div class="grid-card" style="order: 2" data-question="포인트">
+                                    <img th:src="@{/images/icon/happybot/happybot_point.png}" alt="">
+                                    <p>포인트</p>
+                                </div>
+                                <div class="grid-card" style="order: 3" data-question="주문결제">
+                                    <img th:src="@{/images/icon/happybot/happybot_pay.png}" alt="">
+                                    <p>주문결제</p>
+                                </div>
+                                <div class="grid-card" style="order: 4" data-question="배달">
+                                    <img th:src="@{/images/icon/happybot/happybot_delivery.png}" alt="">
+                                    <p>배달</p>
+                                </div>
+                                <div class="grid-card" style="order: 5" data-question="배송상품">
+                                    <img th:src="@{/images/icon/happybot/happybot_product.png}" alt="">
+                                    <p>배송상품</p>
+                                </div>
+                                <div class="grid-card" style="order: 6" data-question="쿠폰">
+                                    <img th:src="@{/images/icon/happybot/happybot_ticket.png}" alt="">
+                                    <p>쿠폰</p>
+                                </div>
+                                <div class="grid-card" style="order: 7" data-question="이벤트">
+                                    <img th:src="@{/images/icon/happybot/happybot_event.png}" alt="">
+                                    <p>이벤트</p>
+                                </div>
+                                <div class="grid-card" style="order: 8" data-question="이용정책">
+                                    <img th:src="@{/images/icon/happybot/happybot_policy.png}" alt="">
+                                    <p>이용정책</p>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="timestamp" id="welcome-time"></span>
+        </div>
+        <div class="question-wrap">
+            <div class="question-bar">
+                <input type="text" class="question-input">
+                <img th:src="@{/images/icon/happybot/happybot_send.png}" alt="" class="input-img">
+            </div>  
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>

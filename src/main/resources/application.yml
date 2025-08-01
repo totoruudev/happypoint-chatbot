@@ -1,0 +1,22 @@
+server:
+  port: 8091
+
+spring:
+  application:
+    name: happypoint
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/happypoint
+    username: root
+    password: 1234
+    driver-class-name:
+      com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}

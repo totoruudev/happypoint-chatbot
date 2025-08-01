@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link href="/css/login.css" rel="stylesheet">
+    <title>로그인</title>
+</head>
+
+<body>
+    <!-- 브레드크럼 -->
+    <nav class="page-navigation">
+        <ul class="page-navigation-inner">
+            <li class="page-nav"><a th:href="@{/}">HOME</a></li>
+            <li class="page-nav active"><a th:href="@{/user/login}">로그인</a></li>
+        </ul>
+    </nav>
+
+    <div class="section">
+        <div class="section-pagetitle" id="login-title">
+            <h2 class="title">로그인</h2>
+            <h3 class="subtitle">안녕하세요, 해피포인트 입니다</h3>
+        </div>
+        <div class="section-inner">
+            <div class="login-form-wrap">
+                <form action="#" class="login-form" method="post">
+                    <input type="text" id="id" placeholder="아이디" title="아이디 입력">
+                </form>
+                <form action="#" class="login-form" method="post">
+                    <input type="text" id="pw" placeholder="비밀번호" title="비밀번호 입력">
+                </form>
+            </div>
+        </div>
+        <div class="section-login-support">
+            <div class="keepid">
+                <span>
+                    <input type="checkbox" id="id-save">
+                </span>
+                <span class="keepid-save">아이디 저장</span>
+            </div>
+            <div class="login-assist">
+                <ul class="login-assist-list">
+                    <li><a th:href="@{/user/find-id}">아이디 찾기</a></li>
+                    <li class="list-divide"></li>
+                    <li><a th:href="@{/user/find-pw}">비밀번호 찾기</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="login-verify-wrap">
+            <div class="login-verify">
+                <p>( CLOUDFLARE 보안창 )</p>
+            </div>
+        </div>
+        <div class="login-btn-wrap">
+            <button type="submit" class="login-btn">
+                로그인
+            </button>
+        </div>
+        <div class="login-help">
+            <span>해피포인트가 처음이신가요?</span>
+            <span>
+                <a th:href="@{/user/join}" class="happypoint-join">회원가입</a>
+            </span>
+        </div>
+        <div class="login-add-wrap">
+            <a th:href="@{/}">
+                <div class="login-add"></div>
+            </a>
+        </div>
+    </div>
+
+</body>
+
+</html>
